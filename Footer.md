@@ -1,0 +1,1 @@
+https://github.com/1NC22/nay.wiki.git
